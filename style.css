@@ -1,0 +1,175 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f5fbff;
+    color: #263746;
+
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background-color: blanchedalmond;
+
+}
+
+.logo {
+    color: #1686b5;
+    font-size: 28px;
+
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #263746;
+    margin-left: 20px;
+}
+
+.hero {
+    min-height: 350px;
+    background: linear-gradient(135deg, #c8edff, #eaf8ff);
+    display: flex;
+    align-items: center;
+    padding: 50px 8%;
+}
+
+.hero h1 {
+    color: #147ca8;
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    margin-bottom: 25px;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #1686b5;
+    color: white;
+    border: none;
+    padding: 13px 22px;
+    border-radius: 8px;
+    text-decoration: none;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.section {
+    padding: 55px 8%;
+    text-align: center;
+}
+
+.section h2 {
+    color: #147ca8;
+    margin-bottom: 12px;
+}
+
+.subtitle {
+    color: #71808b;
+    margin-bottom: 30px;
+}
+
+.service-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.service-card {
+    background: white;
+    padding: 30px 20px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px #dcecf4;
+}
+
+.service-card h3 {
+    color: #1686b5;
+    margin-bottom: 15px;
+}
+
+.service-card p {
+    line-height: 1.6;
+}
+
+.order-section {
+    background-color: #eaf7fd;
+}
+
+form {
+    max-width: 500px;
+    margin: auto;
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    text-align: left;
+}
+
+form label {
+    display: block;
+    margin: 15px 0 7px;
+    font-weight: bold;
+}
+
+form input,
+form textarea,
+form select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccdce5;
+    border-radius: 7px;
+    font-size: 14px;
+}
+
+form textarea {
+    min-height: 90px;
+}
+
+form button {
+    width: 100%;
+    margin-top: 20px;
+}
+
+#hasilPesanan {
+    max-width: 500px;
+    margin: 20px auto 0;
+    padding: 15px;
+    border-radius: 8px;
+    background: white;
+}
+
+footer {
+    background-color: #147ca8;
+    color: white;
+    text-align: center;
+    padding: 30px;
+    line-height: 2;
+}
+
+@media (max-width: 700px) {
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .nav-links a {
+        margin: 0 6px;
+        font-size: 13px;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .service-container {
+        grid-template-columns: 1fr;
+    }
+}
