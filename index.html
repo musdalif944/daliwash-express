@@ -2,7 +2,7 @@
 <html lang="id">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width-device-width, initial-scale=1.0"
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Daliwash - Laundry Online</title>
     <link rel="stylesheet" href="style.css">
     </head>
@@ -14,7 +14,8 @@
                 <div class="nav-links">
                     <a href="#home">Beranda</a>
                     <a href="#Layanan">Layanan</a>
-                    <a href="#Pesan">Pemesanan
+                    <a href="#harga">Harga</a>
+                    <a href="#Pesan">Pemesanan</a>
                     </div>
                     </nav>
                 </header>
@@ -45,39 +46,101 @@
 
             <div class="service-card">
                 <h3>🚚 Antar Jemput</h3>
-                <p>Kurir menjemput dan mengantarkan
-                pakaian langsung ke alamat pelanggan.</p>
+                 <h2>Rp15.000</h2>
+                <p>Per kilometer</p>
             </div>
         </div>
     </section>
+
+<section id="harga" class="section">
+    <h2>Daftar Harga DaliWash</h2>
+    <p class="subtitle">Harga layanan kami yang ramah di kantong.</p>
+
+    <div class="service-container">
+
+        <div class="service-card">
+            <h3>⚡ Laundry Express</h3>
+            <h2>Rp25.000</h2>
+            <p>Per kilogram</p>
+        </div>
+
+        <div class="service-card">
+            <h3>👕 Setrika</h3>
+            <h2>Rp30.000</h2>
+            <p>Per kilogram</p>
+        </div>
+
+        <div class="service-card">
+            <h3>🚚 Antar Jemput</h3>
+            <h2>Rp15.000</h2>
+            <p>Per kilometer</p>
+        </div>
+
+    </div>
+</section>
+
 
     <section id="pesan" class="section order-section">
         <h2>Formulir Pemesanan</h2>
         <p class="subtitle">Isi data berikut untuk memesan layanan DaliWash.</p>
 
         <form id="orderForm">
-            <label>Nama Pelanggan</label>
-            <input type="text" id="nama" placeholder="Masukkan nama" required>
+    <label>Nama Pelanggan</label>
+    <input type="text" id="nama" placeholder="Masukkan nama" required>
 
-            <label>Nomor HP</label>
-            <input type="tel" id="telepon" placeholder="Masukkan nomor HP" required>
+    <label>Nomor HP</label>
+    <input type="tel" id="telepon" placeholder="Masukkan nomor HP" required>
 
-            <label>Alamat Penjemputan</label>
-            <textarea id="alamat" placeholder="Masukkan alamat lengkap" required></textarea>
+    <label>Alamat Penjemputan</label>
+    <textarea id="alamat" placeholder="Masukkan alamat lengkap" required></textarea>
 
-            <label>Pilih Layanan</label>
-            <select id="layananPilihan" required>
-                <option value="">-- Pilih Layanan --</option>
-                <option value="Laundry Express">Laundry Express</option>
-                <option value="Setrika">Setrika</option>
-            </select>
+    <label>Pilih Layanan Laundry</label>
 
-            <label>Jadwal Penjemputan</label>
-            <input type="date" id="tanggal" required>
+    <div class="pilihan-layanan">
+        <label>
+            <input type="checkbox" id="express">
+            Laundry Express (Rp25.000/kg)
+        </label>
 
-            <button type="submit" class="btn">Kirim Pesanan</button>
-        </form>
+        <input
+            type="number"
+            id="beratExpress"
+            min="0.1"
+            step="0.1"
+            placeholder="Berat Laundry Express (kg)"
+        >
 
+        <label>
+            <input type="checkbox" id="setrika">
+            Setrika (Rp30.000/kg)
+        </label>
+
+        <input
+            type="number"
+            id="beratSetrika"
+            min="0.1"
+            step="0.1"
+            placeholder="Berat Setrika (kg)"
+        >
+    </div>
+
+    <label>Jarak Antar Jemput (km)</label>
+    <input
+        type="number"
+        id="jarak"
+        min="0"
+        step="0.1"
+        value="0"
+        placeholder="Masukkan jarak dalam km"
+    >
+
+    <label>Jadwal Penjemputan</label>
+    <input type="date" id="tanggal" required>
+
+    <button type="submit" class="btn">Kirim Pesanan</button>
+</form>
+
+<div id="hasilPesanan"></div>
         <div id="hasilPesanan"></div>
     </section>
 
